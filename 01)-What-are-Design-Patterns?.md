@@ -1,6 +1,6 @@
 ### What are Design Patterns?  
 
-Design patterns are patterns (or ways to structure your code) that were designed to get you out of difficult development/coding situations. For instance, maybe if you're having a difficult time with a page loading the singleton pattern could potentially assist you by controlling how often you query for data or instantiate objects.  
+Design patterns are patterns (or ways to structure your code) that were designed to get you out of difficult development/coding situations. For instance, maybe if you're having a difficult time with a page loading the singleton pattern could potentially assist you by controlling how often you query for data or instantiate objects. They're like prescriptions for your code to make it more efficient, more flexible and easier to navigate in the future. A good comparison that describes what design patterns are equivalent to in a more common frame of reference is when a doctor prescribes you medicine for an illness you have. For example, maybe you have a headache, and maybe a doctor could prescribe you Tylenol, Advil or Ibuprofen for it. Most of the time that medicine will work to make treat your headache and make you better. It's the same situation for code, maybe your code is not performant in certain areas, so you prescribe it a design pattern relevant to the situation your code is facing to make it better.   
 
 ***
 
