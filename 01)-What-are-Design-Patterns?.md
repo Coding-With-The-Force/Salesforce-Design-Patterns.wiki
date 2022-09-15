@@ -15,4 +15,6 @@ Design Patterns are wonderful things, but they aren't something that you should 
 
 ***
 
-### What Design Patterns should you learn?
+### What Design Patterns should you learn?  
+
+There are tons and tons of design patterns in existence, so the question is, which ones should I spend my time learning? In my opinion you should learn about the [23 patterns made popular by "The Gang of Four"](https://amzn.to/3S3pZox). These are the most highly regarded and the most widely used design patterns in our industry as of today. These patterns are broken into three categories, Behavioral, Creational and Structural (we'll go over more on why these are broken into categorize and what the categories mean in later sections of this wiki) all 23 patterns are listed below:  
