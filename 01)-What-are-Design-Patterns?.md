@@ -6,6 +6,12 @@ Design patterns are patterns (or ways to structure your code) that were designed
 
 ### When Should you learn about Design Patterns?  
 
+Design Patterns are wonderful things, but they aren't something that you should learn too early in your development career. If you learn design patterns before you learn the basic building blocks of code you often end up trying to conform all of your code to design patterns, and quite frankly not all of your code will conform to design patterns and it shouldn't! So I have two suggestions on what to learn/do first:
+
+1) Before learning design patterns, learn the basic building blocks of code and build a handful of applications first. If you're an apex developer, you can learn about most of those building blocks in my [Beginner Apex Tutorials Playlist](https://www.youtube.com/playlist?list=PL0wESsiWMBTqd9TMVrwC-wFoSVVDGYlzP).  
+
+2) After you learn about the basic building blocks of code, you should learn about code/development design principles. I'd suggest this because design principles are kinda the foundation of design patterns. It will be much easier to understand and learn each design pattern if you learn about some of the more common design principles. If you're unfamiliar with design principles, I also have a tutorial series over the [SOLID Design Principles](https://www.youtube.com/playlist?list=PL0wESsiWMBTohLGsACdQaLFfjzNjeCuLh) that go over the five most highly regarded principles. You could also read the book [Clean Code](https://amzn.to/35PuMDU) by Robert Martin. It is an excellent book.
+
 
 ***
 
