@@ -7,4 +7,4 @@ This wiki hopes to simplify the concept of [Design Patterns](https://en.wikipedi
 
 ### Table of Contents:
 
-1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Design-Patterns/wiki/What-are-Design-Patterns%3F" target="_blank">What are Design Patterns?</a>
+1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Design-Patterns/wiki/01)-What-are-Design-Patterns%3F" target="_blank">What are Design Patterns?</a>
